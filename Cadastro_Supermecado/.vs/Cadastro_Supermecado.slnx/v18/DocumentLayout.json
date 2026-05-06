@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\enzo.snascimento\\Documents\\GitHub\\Cadastro_De_Supermercado\\Cadastro_Supermecado\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F76C44F7-27A8-4393-83B4-08709F9513EE}|Cadastro_Supermecado\\Cadastro_Supermecado.csproj|c:\\users\\enzo.snascimento\\documents\\github\\cadastro_de_supermercado\\cadastro_supermecado\\cadastro_supermecado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F76C44F7-27A8-4393-83B4-08709F9513EE}|Cadastro_Supermecado\\Cadastro_Supermecado.csproj|solutionrelative:cadastro_supermecado\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\enzo.snascimento\\Documents\\GitHub\\Cadastro_De_Supermercado\\Cadastro_Supermecado\\Cadastro_Supermecado\\Program.cs",
+              "RelativeDocumentMoniker": "Cadastro_Supermecado\\Program.cs",
+              "ToolTip": "C:\\Users\\enzo.snascimento\\Documents\\GitHub\\Cadastro_De_Supermercado\\Cadastro_Supermecado\\Cadastro_Supermecado\\Program.cs",
+              "RelativeToolTip": "Cadastro_Supermecado\\Program.cs",
+              "ViewState": "AgIAANMAAAAAAAAAAAAcwNcAAAA6AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-06T17:28:00.535Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

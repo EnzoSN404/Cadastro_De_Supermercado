@@ -1,0 +1,7 @@
+C:\Users\enzo.snascimento\Documents\GitHub\Cadastro_De_Supermercado\Cadastro_Supermecado\Cadastro_Supermecado\bin\Debug\Cadastro_Supermecado.exe.config
+C:\Users\enzo.snascimento\Documents\GitHub\Cadastro_De_Supermercado\Cadastro_Supermecado\Cadastro_Supermecado\bin\Debug\Cadastro_Supermecado.exe
+C:\Users\enzo.snascimento\Documents\GitHub\Cadastro_De_Supermercado\Cadastro_Supermecado\Cadastro_Supermecado\bin\Debug\Cadastro_Supermecado.pdb
+C:\Users\enzo.snascimento\Documents\GitHub\Cadastro_De_Supermercado\Cadastro_Supermecado\Cadastro_Supermecado\obj\Debug\Cadastro_Supermecado.csproj.AssemblyReference.cache
+C:\Users\enzo.snascimento\Documents\GitHub\Cadastro_De_Supermercado\Cadastro_Supermecado\Cadastro_Supermecado\obj\Debug\Cadastro_Supermecado.csproj.CoreCompileInputs.cache
+C:\Users\enzo.snascimento\Documents\GitHub\Cadastro_De_Supermercado\Cadastro_Supermecado\Cadastro_Supermecado\obj\Debug\Cadastro_Supermecado.exe
+C:\Users\enzo.snascimento\Documents\GitHub\Cadastro_De_Supermercado\Cadastro_Supermecado\Cadastro_Supermecado\obj\Debug\Cadastro_Supermecado.pdb
